@@ -8,11 +8,22 @@ use Illuminate\Database\Seeder;
 
 class CustomerSeeder extends Seeder
 {
-    /**
-     * Run the database seeds.
-     */
-    public function run(): void
+public function run(): void
     {
-        Customer::factory()->count(30)->create();
+        Customer::create([
+            'first_name' => 'John Joshua',
+            'last_name'  => 'Mascarinas',
+            'email'      => 'johnjoshuamascarinas@gmail.com',
+            'phone'      => '09634491864'
+        ]);
+
+        Customer::create([
+            'first_name' => 'Jong',
+            'last_name'  => 'Kal',
+            'email'      => 'mjongkal@gmail.com',
+            'phone'      => '09451637246'
+        ]);
+
+
     }
 }
